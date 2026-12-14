@@ -1,4 +1,4 @@
-# SocialMedia .NET App (ScolarProject)
+# SocialMedia .NET App
 
 A social media REST API built with **ASP.NET Core 8**, following **Clean Architecture**.
 Users can register and log in (JWT or Facebook), follow each other with follow requests, and chat in private or group chat rooms.
